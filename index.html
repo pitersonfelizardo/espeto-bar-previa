@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Espeto Bar & Restaurante · Mineiros/GO</title>
+<meta name="description" content="Espeto Bar & Restaurante em Mineiros/GO: self service com churrasco, marmitas, espetinhos na brasa e entrega. Peça pelo WhatsApp (64) 99944-0808.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Espeto Bar & Restaurante · Mineiros/GO">
+<meta property="og:description" content="Comida boa todo dia. Self service com churrasco, marmitas e espetinhos. Aqui é diferente!">
+<meta property="og:image" content="img/og.jpg">
+<meta name="theme-color" content="#140504">
+<link rel="icon" href="img/icone.png">
+<style>
+@font-face{font-family:Outfit;font-weight:600;font-display:swap;src:url(fonts/outfit-600-normal.woff2)}
+@font-face{font-family:Outfit;font-weight:700;font-display:swap;src:url(fonts/outfit-700-normal.woff2)}
+@font-face{font-family:Manrope;font-weight:400;font-display:swap;src:url(fonts/manrope-400-normal.woff2)}
+@font-face{font-family:Manrope;font-weight:600;font-display:swap;src:url(fonts/manrope-600-normal.woff2)}
+@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(fonts/manrope-800-normal.woff2)}
+:root{--bg:#140504;--bg2:#1f0907;--rd:#d81e12;--rd2:#ff4422;--am:#ffd21a;--am2:#ffb000;--tx:#fff6e6;--mu:#e3c3b0;--vd:#25d366;--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--tx);font-family:Manrope,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.w{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{font-family:Outfit,sans-serif;line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.6vw,54px);margin-bottom:14px}
+h2 em{font-style:normal;color:var(--am)}
+.kick{display:inline-block;font-family:Outfit;font-weight:600;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--am);margin-bottom:12px}
+.lead{color:var(--mu);font-size:clamp(16px,1.5vw,19px);max-width:56ch}
+.i{width:22px;height:22px;flex:none}
+/* topo */
+.top{position:sticky;top:0;z-index:20;background:rgba(20,5,4,.82);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,210,26,.12)}
+.top .w{display:flex;align-items:center;gap:14px;height:70px}
+.top img{width:46px;height:46px;border-radius:50%;box-shadow:0 0 0 2px var(--am)}
+.top .nm{font-family:Outfit;font-weight:700;font-size:18px;line-height:1.1}
+.top .nm small{display:block;font-family:Manrope;font-weight:600;font-size:11px;color:var(--mu);letter-spacing:.06em}
+.top nav{margin-left:auto;display:flex;gap:26px;font-weight:600;font-size:15px;color:var(--mu)}
+.top nav a:hover{color:var(--am)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:15px 26px;font-weight:800;font-size:16px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.bz{background:var(--vd);color:#052812;box-shadow:0 12px 30px rgba(37,211,102,.35)}
+.ba{background:var(--am);color:#2a0d00;box-shadow:0 12px 30px rgba(255,210,26,.25)}
+.bo{border:1.5px solid rgba(255,230,200,.35);color:var(--tx)}
+.top .bz{padding:10px 18px;font-size:14px}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(48px,8vw,110px) 0 clamp(56px,8vw,100px);background:
+ radial-gradient(60% 70% at 85% 20%,rgba(255,68,34,.38),transparent 65%),
+ radial-gradient(50% 60% at 0% 100%,rgba(255,176,0,.18),transparent 70%),
+ linear-gradient(180deg,#250a07,#140504)}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 2px,transparent 2px 34px),repeating-linear-gradient(90deg,rgba(0,0,0,.18) 0 2px,transparent 2px 70px);mask:linear-gradient(180deg,#000,transparent 85%)}
+.hero .w{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:4vw;align-items:center}
+.hero h1{font-size:clamp(46px,7vw,92px);text-transform:none}
+.hero h1 span{color:var(--am);display:block;text-shadow:0 4px 0 #8f1208}
+.hero .lead{margin:22px 0 32px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.selo{display:flex;flex-wrap:wrap;gap:18px;margin-top:34px;color:var(--mu);font-size:14px;font-weight:600}
+.selo span{display:flex;align-items:center;gap:8px}
+.selo .i{color:var(--am)}
+.arte{position:relative;justify-self:center}
+.arte .logo{width:min(420px,78vw);border-radius:50%;box-shadow:0 0 0 6px rgba(255,210,26,.85),0 0 90px rgba(255,68,34,.55);animation:flut 6s ease-in-out infinite}
+@keyframes flut{50%{transform:translateY(-10px) rotate(-1.5deg)}}
+.arte .tag{position:absolute;right:-6%;bottom:8%;background:var(--am);color:#2a0d00;font-family:Outfit;font-weight:700;padding:12px 18px;border-radius:16px;transform:rotate(-6deg);box-shadow:0 14px 30px rgba(0,0,0,.4);font-size:18px;line-height:1.1}
+.arte .tag small{display:block;font-family:Manrope;font-size:12px;font-weight:800}
+/* seções */
+section{padding:clamp(64px,9vw,110px) 0}
+.alt{background:linear-gradient(180deg,var(--bg2),var(--bg))}
+.dia{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:center}
+.precos{display:grid;gap:14px;margin-top:26px}
+.ss{display:flex;justify-content:space-between;align-items:center;gap:16px;background:linear-gradient(90deg,var(--rd),var(--rd2));border-radius:var(--r);padding:22px 26px;box-shadow:0 18px 40px rgba(216,30,18,.3)}
+.ss b{font-family:Outfit;font-size:clamp(20px,2vw,26px)}
+.ss strong{font-family:Outfit;font-size:clamp(34px,4vw,48px);color:var(--am);white-space:nowrap}
+.mm{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.mm div{border:1px solid rgba(255,210,26,.28);background:rgba(255,255,255,.04);border-radius:18px;padding:18px 12px;text-align:center}
+.mm small{display:block;color:var(--mu);font-weight:600}
+.mm strong{font-family:Outfit;font-size:30px;color:var(--am)}
+.inc{margin-top:22px;color:var(--mu)}
+.inc b{color:var(--tx)}
+.flyer{border-radius:26px;box-shadow:0 40px 80px rgba(0,0,0,.55);transform:rotate(2deg)}
+.fotos{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:46px}
+.fotos figure{border-radius:18px;overflow:hidden;position:relative;aspect-ratio:4/3}
+.fotos img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.fotos figure:hover img{transform:scale(1.06)}
+.fotos figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;background:linear-gradient(transparent,rgba(0,0,0,.8));font-weight:800;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1);border-radius:var(--r);padding:28px}
+.card .i{width:46px;height:46px;padding:11px;border-radius:14px;background:linear-gradient(135deg,var(--am),var(--am2));color:#2a0d00;margin-bottom:16px}
+.card h3{font-size:22px;margin-bottom:8px}
+.card p{color:var(--mu)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tags span{background:rgba(216,30,18,.22);border:1px solid rgba(255,68,34,.35);border-radius:999px;padding:6px 13px;font-size:14px;font-weight:600}
+.entrega{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;background:linear-gradient(120deg,#3a0c07,#1c0604);border:1px solid rgba(255,210,26,.18);border-radius:30px;padding:clamp(28px,4vw,54px)}
+.nums{display:flex;gap:34px;margin:22px 0 28px;flex-wrap:wrap}
+.nums div strong{display:block;font-family:Outfit;font-size:34px;color:var(--am)}
+.nums div small{color:var(--mu);font-weight:600}
+.bebidas{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;font-size:15px}
+.bebidas div{display:flex;justify-content:space-between;border-bottom:1px dashed rgba(255,255,255,.12);padding:7px 0}
+.bebidas b{color:var(--am)}
+.onde{display:grid;grid-template-columns:.9fr 1.1fr;gap:4vw;align-items:center}
+.mapa{border-radius:26px;overflow:hidden;border:1px solid rgba(255,255,255,.12);aspect-ratio:4/3;background:#2a1410}
+.mapa iframe{width:100%;height:100%;border:0;filter:saturate(.85) contrast(1.05)}
+.lin{display:flex;gap:14px;align-items:flex-start;margin:18px 0}
+.lin .i{color:var(--am);margin-top:3px}
+.lin small{display:block;color:var(--mu)}
+footer{padding:40px 0 110px;border-top:1px solid rgba(255,255,255,.08);color:var(--mu);font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer img{width:40px;border-radius:50%}
+.prev{background:var(--am);color:#2a0d00;text-align:center;font-weight:800;font-size:13px;padding:7px 10px}
+.flut{position:fixed;right:18px;bottom:18px;z-index:30;width:62px;height:62px;border-radius:50%;background:var(--vd);display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.45);animation:pulso 2.4s infinite}
+.flut .i{width:32px;height:32px;color:#fff}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+.rv.on{opacity:1;transform:none}
+@media (max-width:900px){
+ .top nav{display:none}.top .bz{margin-left:auto}
+ .hero .w,.dia,.entrega,.onde{grid-template-columns:1fr}
+ .arte{order:-1}.arte .logo{width:min(300px,70vw)}
+ .fotos{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr}
+ .bebidas{grid-template-columns:1fr}
+ .flyer{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="prev">Prévia do site · em aprovação</div>
+<header class="top"><div class="w">
+ <img src="img/logo-natal.jpg" alt="Logomarca Espeto Bar & Restaurante">
+ <div class="nm">Espeto Bar<small>& RESTAURANTE · MINEIROS/GO</small></div>
+ <nav><a href="#cardapio">Cardápio</a><a href="#entrega">Entrega</a><a href="#casa">Na casa</a><a href="#onde">Onde fica</a></nav>
+ <a class="btn bz" href="https://wa.me/5564999440808?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>Pedir</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="w">
+ <div>
+  <span class="kick">Mineiros · GO</span>
+  <h1>Comida boa todo dia.<span>Aqui é diferente!</span></h1>
+  <p class="lead">Self service com churrasco, marmitas caprichadas e espetinho na brasa. Sabor, qualidade e tradição na sua mesa, no salão ou em casa.</p>
+  <div class="acts">
+   <a class="btn bz" href="https://wa.me/5564999440808?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>Pedir pelo WhatsApp</a>
+   <a class="btn ba" href="https://espetobarerestaurante.menudino.com" target="_blank" rel="noopener">Ver cardápio e pedir</a>
+   <a class="btn bo" href="#onde">Como chegar</a>
+  </div>
+  <div class="selo">
+   <span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>Entrega em 70 a 80 min</span>
+   <span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>Taxa de entrega R$ 8,00</span>
+  </div>
+ </div>
+ <div class="arte"><img class="logo" src="img/logo-natal.jpg" alt="Espeto Bar & Restaurante"><div class="tag"><small>SELF SERVICE COM CHURRASCO</small>R$ 39,99</div></div>
+</div></section>
+
+<section id="cardapio" class="alt"><div class="w">
+ <div class="dia">
+  <div class="rv">
+   <span class="kick">Cardápio do dia</span>
+   <h2>Comida de verdade,<br><em>do jeito que você gosta.</em></h2>
+   <p class="lead">Todo dia tem almoço completo: no salão, no self service com churrasco, ou na marmita para levar ou receber em casa.</p>
+   <div class="precos">
+    <div class="ss"><b>Self service com churrasco</b><strong>R$ 39,99</strong></div>
+    <div class="mm"><div><small>Marmita pequena</small><strong>R$ 20</strong></div><div><small>Marmita média</small><strong>R$ 25</strong></div><div><small>Marmita grande</small><strong>R$ 30</strong></div></div>
+   </div>
+   <p class="inc"><b>Acompanha:</b> arroz, feijão de caldo, feijão tropeiro, macarrão e purê de batata. <b>Pratos principais:</b> carne de porco frita e churrasco. <b>Salada:</b> alface e repolho com tomate.</p>
+  </div>
+  <img class="flyer rv" src="img/flyer.jpg" alt="Cardápio do dia do Espeto Bar & Restaurante" loading="lazy">
+ </div>
+ <div class="fotos rv">
+  <figure><img src="img/p4.jpg" alt="Marmita com churrasco" loading="lazy"><figcaption>Marmita com churrasco</figcaption></figure>
+  <figure><img src="img/p2.jpg" alt="Feijão tropeiro" loading="lazy"><figcaption>Feijão tropeiro</figcaption></figure>
+  <figure><img src="img/p3.jpg" alt="Feijão de caldo" loading="lazy"><figcaption>Feijão de caldo</figcaption></figure>
+  <figure><img src="img/p1.jpg" alt="Arroz" loading="lazy"><figcaption>Arroz soltinho</figcaption></figure>
+ </div>
+</div></section>
+
+<section><div class="w">
+ <div class="rv"><span class="kick">Na brasa</span><h2>Espetinhos<br><em>assados na hora.</em></h2>
+ <p class="lead">Para a noite com os amigos, com a cerveja gelada e a jantinha.</p></div>
+ <div class="cards rv">
+  <div class="card"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 21L21 3"/><rect x="9" y="7" width="4" height="4" rx="1" transform="rotate(45 11 9)"/><rect x="13" y="3" width="4" height="4" rx="1" transform="rotate(45 15 5)"/></svg><h3>Espetinhos</h3><p>Assados na brasa, na hora do pedido.</p>
+   <div class="tags"><span>Carne</span><span>Picanha</span><span>Cupim</span><span>Fraldinha</span><span>Coração</span><span>Frango</span><span>Linguiça</span><span>Queijo</span></div></div>
+  <div class="card"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 13h16a8 8 0 0 1-16 0z"/><path d="M8 9c0-2 2-2 2-4M13 9c0-2 2-2 2-4"/></svg><h3>Jantinha</h3><p>Prato completo para a noite, com o espetinho que você escolher.</p></div>
+  <div class="card"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10a8 5 0 0 1 16 0z"/><path d="M4 14h16M5 18h14a2 2 0 0 0 0 0"/></svg><h3>Lanches e porções</h3><p>Lanches da casa e porções para dividir na mesa.</p></div>
+ </div>
+</div></section>
+
+<section id="entrega" class="alt"><div class="w">
+ <div class="entrega rv">
+  <div>
+   <span class="kick">Entrega</span>
+   <h2>Peça agora<br><em>e receba em casa.</em></h2>
+   <div class="nums"><div><strong>70-80 min</strong><small>tempo de entrega</small></div><div><strong>R$ 8,00</strong><small>taxa de entrega</small></div></div>
+   <div class="acts">
+    <a class="btn bz" href="https://wa.me/5564999440808?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">(64) 99944-0808</a>
+    <a class="btn ba" href="https://espetobarerestaurante.menudino.com" target="_blank" rel="noopener">Pedir pelo cardápio digital</a>
+   </div>
+  </div>
+  <div>
+   <span class="kick">Bebidas geladas</span>
+   <div class="bebidas">
+    <div>Coca-Cola 2 L <b>R$ 14</b></div><div>Coca-Cola 600 ml <b>R$ 7</b></div>
+    <div>Coca-Cola lata <b>R$ 6</b></div><div>Guaraná Mineiro 2 L <b>R$ 14</b></div>
+    <div>Fanta laranja 600 ml <b>R$ 7</b></div><div>H2O limão <b>R$ 7</b></div>
+    <div>Água com gás <b>R$ 5</b></div><div>Água sem gás <b>R$ 5</b></div>
+   </div>
+   <p class="inc">Cervejas, sucos naturais e Del Valle no cardápio digital.</p>
+  </div>
+ </div>
+</div></section>
+
+<section id="casa"><div class="w">
+ <div class="rv"><span class="kick">Na casa</span><h2>Um lugar para<br><em>ficar mais.</em></h2></div>
+ <div class="cards rv">
+  <div class="card"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg><h3>Música ao vivo</h3><p>Forró e shows ao vivo. Confira a programação da semana no Instagram.</p></div>
+  <div class="card"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l5-14 9 9z"/><path d="M14 4l1 2M19 6l-2 1M18 10h2"/></svg><h3>Espaço para eventos</h3><p>Aniversários e confraternizações. Chame no WhatsApp para reservar.</p></div>
+  <div class="card"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0"/><path d="M5.5 11v9h13v-9"/></svg><h3>Promoções da semana</h3><p>Dias com preço especial. Siga a casa para não perder.</p></div>
+ </div>
+</div></section>
+
+<section id="onde" class="alt"><div class="w onde">
+ <div class="rv">
+  <span class="kick">Onde fica</span>
+  <h2>Venha<br><em>nos visitar.</em></h2>
+  <div class="lin"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>Avenida Ino Resende, s/n, Qd. 25, Lt. 14</b><small>Setor Ioris · Mineiros/GO · CEP 75834-039</small></div></div>
+  <div class="lin"><svg class="i" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><div><b>(64) 99944-0808</b><small>pedidos e reservas pelo WhatsApp</small></div></div>
+  <div class="acts" style="margin-top:26px"><a class="btn ba" href="https://www.google.com/maps/search/?api=1&query=Avenida+Ino+Resende+Setor+Ioris+Mineiros+GO+75834-039" target="_blank" rel="noopener">Abrir rota no mapa</a></div>
+ </div>
+ <div class="mapa rv"><iframe title="Mapa do Espeto Bar" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Avenida+Ino+Resende,+Setor+Ioris,+Mineiros+-+GO,+75834-039&output=embed"></iframe></div>
+</div></section>
+</main>
+
+<footer><div class="w">
+ <div style="display:flex;gap:12px;align-items:center"><img src="img/logo-natal.jpg" alt=""><span><b>Espeto Bar & Restaurante</b><br>Mineiros/GO · Aqui é diferente!</span></div>
+ <span>Prévia de site por Claridia</span>
+</div></footer>
+
+<a class="flut" href="https://wa.me/5564999440808?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener" aria-label="Pedir pelo WhatsApp"><svg class="i" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg></a>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
